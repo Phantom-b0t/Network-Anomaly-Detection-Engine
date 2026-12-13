@@ -1,0 +1,27 @@
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Temporary files
+*.tmp
+*.temp
+
+# Local environment and secrets
+.env
+
+# Generated logs
+logs/*.csv
+logs/*.json
+src/gui/logs/*.json
+
+# Compiled files
+*.o
+*.exe
+*.dll
